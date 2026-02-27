@@ -1,0 +1,240 @@
+/* ================== RESET ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ================== BODY ================== */
+body {
+  background: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* ================== CONTAINER ================== */
+.container {
+  width: 100%;
+  max-width: 1350px;   /* Professional wide layout */
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ================== HEADER ================== */
+header {
+  background: #0a2540;
+  color: #fff;
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header nav {
+  float: right;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #ffd166;
+}
+
+/* ================== HERO ================== */
+.hero {
+  background: #f5f7fa;
+  padding: 80px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #0a2540;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+.hero-text h2 {
+  font-size: 2.2rem;
+  color: #0a2540;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* ================== SECTIONS ================== */
+.section {
+  padding: 60px 0;
+}
+
+.section.alt {
+  background: #0a2540;
+  color: #fff;
+  border-radius: 16px;
+  margin: 40px 0;
+  padding: 60px 40px;
+}
+
+.section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #ffd166;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* ================== ITEM ================== */
+.item {
+  margin-bottom: 40px;
+}
+
+.item h4 {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.item .meta {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.item ul {
+  list-style: disc inside;
+}
+
+.item p.tech {
+  font-style: italic;
+  color: #ffd166;
+  margin-top: 10px;
+}
+
+/* ================== SKILLS ================== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin-top: 20px;
+}
+
+.skills li {
+  background: #0a2540;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.skills li:hover {
+  background: #ffd166;
+  color: #0a2540;
+}
+
+/* ================== PROJECTS ================== */
+.project {
+  background: #0a2540;
+  color: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* ================== FOOTER ================== */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0a2540;
+  color: #fff;
+  margin-top: 60px;
+}
+
+/* ================== IMAGE RESPONSIVE ================== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+/* Center experience section items */
+.section .item {
+  text-align: left;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 900px;
+}
+
+/* Fix section spacing */
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Make lists aligned properly */
+.section ul {
+  padding-left: 20px;
+}
+.item {
+  width: 100%;
+  max-width: 900px;
+}
+.item {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+/* ================== TELEGRAM POSTS ================== */
+
+#telegram-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+#telegram-posts .project {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#telegram-posts a {
+  color: #ffd166;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#telegram-posts a:hover {
+  opacity: 0.8;
+}
